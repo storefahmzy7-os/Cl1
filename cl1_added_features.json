@@ -1,0 +1,30 @@
+{
+  "repo": "https://github.com/storefahmzy7-os/Cl1",
+  "style_preserved": true,
+  "added_features": [
+    {
+      "id": "feature-catalog-feed",
+      "name": "Katalog & Sinkronisasi Komik (Chapter, Label, kode)",
+      "description": "Membaca daftar komik, label, dan chapter (maksimal 10 cp per judul) tanpa mengubah style atau tema visual website.",
+      "endpoint": "/api/cl1/features"
+    },
+    {
+      "id": "feature-search-filter",
+      "name": "Pencarian Judul & Filter Cepat",
+      "description": "Menyediakan data indeks judul agar fitur cari/filter di antarmuka berjalan memakai data terbaru.",
+      "endpoint": "/api/cl1/catalog"
+    },
+    {
+      "id": "feature-reader-state",
+      "name": "Penanda Chapter & Riwayat Baca Lokal",
+      "description": "Menyimpan posisi chapter terakhir yang dibuka pengguna secara lokal tanpa mengubah tata letak halaman.",
+      "endpoint": "/api/cl1/reader-state"
+    },
+    {
+      "id": "feature-style-lock",
+      "name": "Proteksi Style & Tata Letak Asli (Style Lock)",
+      "description": "Menjaga seluruh CSS, warna, font, dan komponen visual bawaan tetap utuh saat sinkronisasi data berjalan.",
+      "endpoint": "/api/cl1/style-lock"
+    }
+  ]
+}
