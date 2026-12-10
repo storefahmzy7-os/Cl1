@@ -1,0 +1,193 @@
+{
+  "main": {
+    "id": "2d3a83b59acd01e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "801f8c221be6aa56",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19e131ec64daf661",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Tab baru"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9585ee16443a3fed",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "800dd0e9e73205d5",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Penjelajah berkas"
+        }
+      },
+      {
+        "id": "77294ed70ef1372c",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Penelusuran"
+        }
+      },
+      {
+        "id": "002a79f39572bed2",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tag"
+        }
+      },
+      {
+        "id": "7a8459213a72dd80",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Semua properti"
+        }
+      },
+      {
+        "id": "d4ef780fe59090b2",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Penanda"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "9fb7029d1f9b3dbe",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "1f8d8720cf11e53b",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlink"
+        }
+      },
+      {
+        "id": "dd24f6504e3d4ab6",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Tautan Keluar"
+        }
+      },
+      {
+        "id": "772b8068632a9ce3",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Kerangka"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Buka peralih cepat": false,
+      "graph:Buka tampilan grafik": false,
+      "canvas:Buat kanvas baru": false,
+      "daily-notes:Buka catatan hari ini": false,
+      "templates:Masukkan template": false,
+      "command-palette:Buka palet perintah": false,
+      "bases:Buat basis baru": false
+    }
+  },
+  "active": "800dd0e9e73205d5",
+  "lastOpenFiles": [
+    "public 1/settings/akun/klaim/index.html",
+    "public 1/community/forum/_slug/index.html",
+    "public 1/user/me/index.html",
+    "public 1/user/_username/index.html",
+    "public 1/settings/upgrade/index.html",
+    "public 1/settings/selera/index.html",
+    "public 1/settings/privasi/index.html",
+    "public 1/settings/pembayaran/index.html",
+    "public 1/settings/baca/index.html",
+    "public 1/settings/akun/klaim",
+    "public 1/settings/akun/index.html",
+    "public 1/img/sedih-C9j_YRTS_7663219e06.png",
+    "public 1/img/peak-BUNcuvBQ_a4f96ec80c.png",
+    "public 1/img/marah-BJnoN9iI_8608788c84.png",
+    "public 1/img/ngakak-Bjr3JP6h_c8b1118f78.png",
+    "public 1/img/my-bini-DxAjf5-Z_fe6b2690cf.png",
+    "public 1/img/upvote-BkbCRSLb_40b9457a37.png",
+    "public 1/img/manga-placeholder_5de6a909ee.jpg",
+    "public 1/img/shinigami-s1-mobile_08090c919f.png",
+    "public 1/img/shinigami-s1-desktop_a0c2355c88.png",
+    "public 1/img/icon-192_e4d1e5747e.png"
+  ]
+}
