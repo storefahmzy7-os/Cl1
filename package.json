@@ -1,0 +1,9 @@
+{
+  "name": "fahmzy-fullclone-s1-shinigami-mx",
+  "version": "1.0.0",
+  "description": "Full-site offline clone + .env + Database + Google/FB/Gmail Auth untuk s1.shinigami.mx",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
