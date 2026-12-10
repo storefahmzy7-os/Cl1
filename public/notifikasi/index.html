@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/img/favicon-BcOFQb4e_9f2aab7167.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon_2a15c9d473.png" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Shinigami</title>
+    <meta name="application-name" content="Shinigami" />
+    <meta name="apple-mobile-web-app-title" content="Shinigami" />
+    <meta property="og:site_name" content="Shinigami" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shinigami" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script type="module" crossorigin src="/js/index-CIkhv9Hs_f60ff03251.js"></script>
+    <link rel="stylesheet" crossorigin href="/css/index-D4AUuECw_e801eac52f.css">
+  <meta name="sg-strata" content="on"></head>
+  <body>
+    <div id="root"></div>
+  
+<script id="fahmzy-auth-bridge">
+(function(){
+  function openAuthPortal(provider){
+    var url = '/auth/portal' + (provider ? ('?provider=' + encodeURIComponent(provider)) : '');
+    window.location.href = url;
+  }
+
+  document.addEventListener('click', function(e){
+    var el = e.target.closest('button, a, [role="button"], input[type="button"], input[type="submit"]');
+    if(!el) return;
+    var txt = ((el.innerText || el.value || el.getAttribute('aria-label') || '') + ' ' + (el.className || '') + ' ' + (el.id || '')).toLowerCase();
+    if(txt.indexOf('google') !== -1){
+      e.preventDefault(); e.stopPropagation();
+      openAuthPortal('google');
+    } else if(txt.indexOf('facebook') !== -1 || txt.indexOf('fb-login') !== -1){
+      e.preventDefault(); e.stopPropagation();
+      openAuthPortal('facebook');
+    } else if(txt.indexOf('gmail') !== -1){
+      e.preventDefault(); e.stopPropagation();
+      openAuthPortal('gmail');
+    }
+  }, true);
+
+  document.addEventListener('submit', function(e){
+    var form = e.target;
+    if(!form || !form.querySelector) return;
+    var passInput = form.querySelector('input[type="password"]');
+    if(!passInput) return;
+    e.preventDefault();
+    var userInput = form.querySelector('input[type="email"], input[name*="email"], input[name*="user"], input[type="text"]');
+    var email = userInput ? userInput.value.trim() : 'user@local.dev';
+    var password = passInput.value;
+    var isRegister = (form.innerText || '').toLowerCase().match(/daftar|register|sign up/);
+    var endpoint = isRegister ? '/auth/register' : '/auth/login';
+    fetch(endpoint, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({email: email, password: password, name: email.split('@')[0]})
+    }).then(function(r){ return r.json(); }).then(function(res){
+      if(res.ok){
+        window.location.href = '/auth/portal?logged=1';
+      } else {
+        alert(res.error || 'Gagal login');
+      }
+    }).catch(function(){
+      openAuthPortal('local');
+    });
+  }, true);
+})();
+</script>
+
+</body>
+</html>
