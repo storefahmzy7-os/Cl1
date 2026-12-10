@@ -1,0 +1,363 @@
+{
+  "tiers": [
+    "Semua",
+    "PLUS",
+    "PRO",
+    "MAX"
+  ],
+  "avatars": [
+    "Avatar 2",
+    "Avatar 3",
+    "Avatar 4",
+    "Avatar 5",
+    "Avatar 6",
+    "Avatar 7",
+    "Avatar 8",
+    "Avatar 9",
+    "Avatar 10"
+  ],
+  "borders": [
+    {
+      "id": "none",
+      "name": "Tanpa bingkai",
+      "tier": "FREE",
+      "unlocked": true
+    },
+    {
+      "id": "angry",
+      "name": "Angry",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "cat-ears",
+      "name": "Cat Ears",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "deaths-edge",
+      "name": "Death's Edge",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "fox-hat",
+      "name": "Fox Hat",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "frog-hat",
+      "name": "Frog Hat",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "im-a-clown",
+      "name": "I'm a Clown",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "in-love",
+      "name": "In Love",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "soul-leaving",
+      "name": "Soul Leaving ...",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "starry-eyed",
+      "name": "Starry Eyed",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "sweat-drops",
+      "name": "Sweat Drops",
+      "tier": "PLUS",
+      "unlocked": true
+    },
+    {
+      "id": "astronaut-helmet",
+      "name": "Astronaut Helmet",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "bunny-zzzs",
+      "name": "Bunny Zzzs",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "cat-ear-headset",
+      "name": "Cat Ear Headset",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "cybernetic",
+      "name": "Cybernetic",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "eldritch-ring",
+      "name": "Eldritch Ring",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "flaming-sword",
+      "name": "Flaming Sword",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "ghosts",
+      "name": "Ghosts",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "hood-dark",
+      "name": "Hood Dark",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "magic-portal",
+      "name": "Magic Portal Bl...",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "pipedream",
+      "name": "Pipedream",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "rift-butterfly",
+      "name": "Rift Butterfly",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "sakura-ink",
+      "name": "Sakura Ink",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "slither-n-snack",
+      "name": "Slither 'n' Snack",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "snowfall",
+      "name": "Snowfall",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "straw-hat",
+      "name": "Straw Hat",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "torgal-puppy",
+      "name": "Torgal Puppy",
+      "tier": "PRO",
+      "unlocked": true
+    },
+    {
+      "id": "akuma",
+      "name": "Akuma",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "arcane-sigil",
+      "name": "Arcane Sigil",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "chun-li",
+      "name": "Chun-Li",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "clyde-invaders",
+      "name": "Clyde Invaders",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "feelin-awe",
+      "name": "Feelin' Awe",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "feelin-nervous",
+      "name": "Feelin' Nervous",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "feelin-panic",
+      "name": "Feelin' Panic",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "feelin-scrumptious",
+      "name": "Feelin' Scrump...",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "fishbones",
+      "name": "Fishbones",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "implant",
+      "name": "Implant",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "joystick",
+      "name": "Joystick",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "ken",
+      "name": "Ken",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "lamball",
+      "name": "Lamball",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "m-bison",
+      "name": "M. Bison",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "mallow-jump",
+      "name": "Mallow Jump",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "mech-flora",
+      "name": "Mech Flora",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "omens-cowl",
+      "name": "Omen's Cowl",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "powered-by-s",
+      "name": "Powered By S...",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "rainy-mood",
+      "name": "Rainy Mood",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "tga-controller",
+      "name": "TGA Controller",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "the-anomaly",
+      "name": "The Anomaly",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "the-atlas-gauntlet",
+      "name": "The Atlas Gau...",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "the-hexcore",
+      "name": "The Hexcore",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "timekeepers",
+      "name": "Timekeeper's ...",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "valorant-champ",
+      "name": "Valorant Cham...",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "wingmans-go",
+      "name": "Wingman's Go...",
+      "tier": "MAX",
+      "unlocked": true
+    },
+    {
+      "id": "yoru-dimension",
+      "name": "Yoru Dimensio...",
+      "tier": "MAX",
+      "unlocked": true
+    }
+  ]
+}
